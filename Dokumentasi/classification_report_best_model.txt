@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+        ADDR       0.45      0.88      0.60        42
+        DATE       0.95      0.94      0.94      2428
+          ID       0.71      0.98      0.83       253
+        NAME       0.81      0.56      0.66       906
+         PII       0.57      0.88      0.69        94
+
+   micro avg       0.87      0.85      0.86      3723
+   macro avg       0.70      0.85      0.75      3723
+weighted avg       0.88      0.85      0.86      3723
